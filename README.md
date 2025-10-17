@@ -56,7 +56,7 @@ Vite & React 18
   - Fast dev server, modern build pipeline, React 18 features (automatic batching, concurrent rendering).
 
 Unique id: 
-  - derived from sha1(index + JSON.stringify(row.someField)) would be overkill — I create a deterministic string row.id ?? index so it's stable per session. If the dataset includes a natural unique field prefer that
+  - Derived from sha1(index + JSON.stringify(row.someField)) would be overkill — I create a deterministic string row.id ?? index so it's stable per session. If the dataset includes a natural unique field prefer that
 
 ## Next improvements
 - Server-side pagination endpoint to avoid full download.
